@@ -65,7 +65,7 @@ resource "yandex_compute_instance" "master" {
   }
 }
 resource "yandex_compute_instance" "nginx" {
-  count       = 1
+  count       = 3
   name        = format("%s-%02d", "${var.project}-nginx", count.index + 1)
   hostname    = format("%s-%02d", "${var.project}-nginx", count.index + 1)
   platform_id = "standard-v3"
